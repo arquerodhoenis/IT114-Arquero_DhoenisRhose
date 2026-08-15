@@ -1,0 +1,14 @@
+#include <stdio.h>
+
+int main()
+{
+    printf(".----------------------.\n");
+    printf("|    KEEP LEARNING     |\n");
+    printf("|                      |\n");
+    printf("|     KEEP CODING      |\n");
+    printf("|                      |\n");
+    printf("|      KEEP GOING      |\n");
+    printf("'----------------------'\n");
+
+    return 0;
+}
